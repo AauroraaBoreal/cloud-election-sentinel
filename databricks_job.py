@@ -17,8 +17,8 @@ import psycopg2
 # TODO: mover a dbutils.widgets o variables de entorno del cluster
 # ============================================================
 
-POSTGRES_USER     = "postgres.nrtgdkhlyueerektkofu"
-POSTGRES_PASSWORD = "!Duquecito2021"
+POSTGRES_USER     = "postgres.SECRET"
+POSTGRES_PASSWORD = "SECRET"
 POSTGRES_HOST     = "aws-1-us-east-1.pooler.supabase.com"
 POSTGRES_PORT     = "6543"
 POSTGRES_DBNAME   = "postgres"
